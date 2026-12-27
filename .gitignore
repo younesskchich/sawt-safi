@@ -1,0 +1,28 @@
+# Node / frontend build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets — never commit a real .env
+.env
+.env.*
+!.env.example
+
+# Job / temp output
+data/
+jobs/
+testmedia/out/
+testmedia/out_public/
+testmedia/out_raw/
+
+# Editor / OS
+.DS_Store
+.idea/
+*.log

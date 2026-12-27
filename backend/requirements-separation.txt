@@ -1,0 +1,7 @@
+# CPU-only torch first, then the separation stack.
+# The Dockerfile passes --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0
+torchaudio==2.6.0
+demucs==4.0.1
+numpy>=1.26
+scipy>=1.11

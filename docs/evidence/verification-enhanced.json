@@ -1,0 +1,77 @@
+{
+  "job_id": "1a9bf7625af348f2",
+  "source": "testmedia/clip.mp4",
+  "output": "testmedia/out/clip-voiceonly.mp4",
+  "result": {
+    "download_url": "/api/download/1a9bf7625af348f2",
+    "original_url": "/api/media/1a9bf7625af348f2/original",
+    "clean_url": "/api/media/1a9bf7625af348f2/clean",
+    "filename": "clip-voiceonly.mp4",
+    "size_bytes": 601883,
+    "duration_s": 15.0,
+    "video_mode": "copy",
+    "video_codec": "h264",
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "audio_bitrate": "192k",
+    "separator": "demucs",
+    "model": "htdemucs",
+    "enhanced": true,
+    "processing_ms": 18472,
+    "bands_before": {
+      "bass": 51.56,
+      "speech": 31.29,
+      "air": 7.57
+    },
+    "bands_after": {
+      "bass": 36.1,
+      "speech": 27.62,
+      "air": 14.75
+    },
+    "music_reduction_db": 4.14
+  },
+  "checks": {
+    "plays_and_probes": true,
+    "has_audio_stream": true,
+    "has_video_stream": true,
+    "audio_codec": "aac",
+    "duration_in_s": 15.0,
+    "duration_out_s": 15.0,
+    "duration_preserved": true,
+    "resolution": "720x1280",
+    "resolution_preserved": true,
+    "pix_fmt": "yuv420p",
+    "video_mode": "copy",
+    "video_stream_md5_in": "ed27409b933f17cbcce1a28bd5fd4c66",
+    "video_stream_md5_out": "ed27409b933f17cbcce1a28bd5fd4c66",
+    "video_stream_identical": true,
+    "faststart_moov_before_mdat": true,
+    "bands": {
+      "bass": {
+        "before_db": 51.56,
+        "after_db": 36.1,
+        "delta_db": -15.46
+      },
+      "speech": {
+        "before_db": 31.29,
+        "after_db": 27.62,
+        "delta_db": -3.67
+      },
+      "air": {
+        "before_db": 7.57,
+        "after_db": 14.75,
+        "delta_db": 7.18
+      }
+    },
+    "music_band_drop_db": 4.14,
+    "si_sdr_input_db": -10.15,
+    "si_sdr_output_db": 3.27,
+    "si_sdr_gain_db": 13.42,
+    "separator": "demucs",
+    "model": "htdemucs",
+    "enhanced": true,
+    "processing_ms": 18472,
+    "output_size_bytes": 601883
+  }
+}

@@ -1,0 +1,48 @@
+services:
+  voiceonly:
+    build: .
+    image: voiceonly:latest
+    container_name: voiceonly
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      # --- access: your one shared passphrase. Open the app as /?k=<passphrase>
+      APP_PASSWORD: ${APP_PASSWORD:-}
+      # --- storage
+      TEMP_DIR: /data/jobs
+      JOB_TTL_SECONDS: "900"
+      DOWNLOAD_GRACE_SECONDS: "120"
+      # --- limits
+      MAX_UPLOAD_MB: "100"
+      MAX_DURATION_SECONDS: "180"
+      JOB_TIMEOUT_SECONDS: "1800"
+      WORKERS: "1"
+      MAX_QUEUE: "3"
+      # --- separation
+      SEPARATOR: ${SEPARATOR:-auto}
+      DEMUCS_MODEL: ${DEMUCS_MODEL:-htdemucs}
+      DEMUCS_DEVICE: ${DEMUCS_DEVICE:-cpu}
+      DEMUCS_SHIFTS: "1"
+      DEMUCS_RTF: "1.2"
+      TORCH_HOME: /opt/torch
+      # --- web
+      CORS_ORIGINS: "*"
+    volumes:
+      - jobs:/data/jobs
+    # htdemucs peaks around 1.5 GB; leave a little headroom for ffmpeg + torch
+    mem_limit: 2g
+    cpus: "2.0"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3).status==200 else 1)"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  jobs:

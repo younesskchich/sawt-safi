@@ -1,0 +1,7 @@
+# Hugging Face Space requirements (Gradio SDK + ZeroGPU).
+#
+# Do NOT add torch / torchaudio here: ZeroGPU images ship them already, and
+# installing them again is the most common way to break a Space.
+demucs==4.0.1
+numpy
+scipy

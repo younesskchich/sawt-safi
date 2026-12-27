@@ -1,0 +1,77 @@
+{
+  "job_id": "7ec80973b60e4a2f",
+  "source": "testmedia/clip.mp4",
+  "output": "testmedia/out_raw/clip-voiceonly.mp4",
+  "result": {
+    "download_url": "/api/download/7ec80973b60e4a2f",
+    "original_url": "/api/media/7ec80973b60e4a2f/original",
+    "clean_url": "/api/media/7ec80973b60e4a2f/clean",
+    "filename": "clip-voiceonly.mp4",
+    "size_bytes": 595664,
+    "duration_s": 15.0,
+    "video_mode": "copy",
+    "video_codec": "h264",
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "audio_bitrate": "192k",
+    "separator": "demucs",
+    "model": "htdemucs",
+    "enhanced": false,
+    "processing_ms": 18501,
+    "bands_before": {
+      "bass": 51.56,
+      "speech": 31.29,
+      "air": 7.57
+    },
+    "bands_after": {
+      "bass": 30.53,
+      "speech": 21.58,
+      "air": 7.37
+    },
+    "music_reduction_db": 10.62
+  },
+  "checks": {
+    "plays_and_probes": true,
+    "has_audio_stream": true,
+    "has_video_stream": true,
+    "audio_codec": "aac",
+    "duration_in_s": 15.0,
+    "duration_out_s": 15.0,
+    "duration_preserved": true,
+    "resolution": "720x1280",
+    "resolution_preserved": true,
+    "pix_fmt": "yuv420p",
+    "video_mode": "copy",
+    "video_stream_md5_in": "ed27409b933f17cbcce1a28bd5fd4c66",
+    "video_stream_md5_out": "ed27409b933f17cbcce1a28bd5fd4c66",
+    "video_stream_identical": true,
+    "faststart_moov_before_mdat": true,
+    "bands": {
+      "bass": {
+        "before_db": 51.56,
+        "after_db": 30.53,
+        "delta_db": -21.03
+      },
+      "speech": {
+        "before_db": 31.29,
+        "after_db": 21.58,
+        "delta_db": -9.71
+      },
+      "air": {
+        "before_db": 7.57,
+        "after_db": 7.37,
+        "delta_db": -0.2
+      }
+    },
+    "music_band_drop_db": 10.62,
+    "si_sdr_input_db": -10.15,
+    "si_sdr_output_db": 11.53,
+    "si_sdr_gain_db": 21.68,
+    "separator": "demucs",
+    "model": "htdemucs",
+    "enhanced": false,
+    "processing_ms": 18501,
+    "output_size_bytes": 595664
+  }
+}
